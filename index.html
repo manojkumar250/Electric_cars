@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EV Compare | Electric Cars Comparison</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">⚡</span> EV<span>Compare</span></a>
+    <nav>
+      <a href="#home">Home</a><a href="#cars">Explore Cars</a><a href="#compare">Compare</a><a href="#about">About</a>
+    </nav>
+    <a class="nav-button" href="#compare">Compare now ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE ELECTRIC MOBILITY GUIDE</p>
+        <h1>Find the EV that<br><span>moves you.</span></h1>
+        <p class="hero-text">Compare electric cars by price, battery capacity, driving range and charging time — all in one place.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#cars">Explore electric cars</a>
+          <a class="button secondary" href="#compare">Compare models</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="car-count">5</strong><span>Cars listed</span></div>
+          <div><strong>4</strong><span>Key specifications</span></div>
+          <div><strong>100%</strong><span>EV focused</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Electric car illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="energy-badge">⚡ Electric<br>future</div>
+        <div class="car-illustration">
+          <div class="car-glass"></div><div class="car-body"></div>
+          <div class="wheel wheel-left"></div><div class="wheel wheel-right"></div>
+          <div class="light"></div>
+        </div>
+        <div class="art-caption">Drive cleaner. Choose smarter.</div>
+      </div>
+    </section>
+
+    <section class="section" id="cars">
+      <div class="section-heading">
+        <div><p class="eyebrow">DISCOVER YOUR OPTIONS</p><h2>Explore electric cars</h2><p class="muted">Browse the sample vehicle catalogue and add models to your comparison.</p></div>
+        <div class="search-wrap"><input id="searchInput" type="search" placeholder="Search a car or brand..." aria-label="Search cars"></div>
+      </div>
+      <div class="filter-row">
+        <label>Sort by
+          <select id="sortSelect"><option value="default">Recommended</option><option value="price">Price: low to high</option><option value="range">Range: high to low</option><option value="battery">Battery: high to low</option></select>
+        </label>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="car-grid" id="carGrid"></div>
+    </section>
+
+    <section class="compare-section" id="compare">
+      <div class="section-heading">
+        <div><p class="eyebrow">SIDE-BY-SIDE VIEW</p><h2>Compare your shortlist</h2><p class="muted">Choose up to three cars from the catalogue to compare their specifications.</p></div>
+        <button class="text-button" id="clearCompare">Clear selection ↺</button>
+      </div>
+      <div id="compareEmpty" class="empty-state"> <span>＋</span><h3>Your comparison is waiting</h3><p>Add two or more cars using the cards above.</p></div>
+      <div id="comparisonArea" class="comparison-area hidden">
+        <div class="table-scroll"><table id="comparisonTable"></table></div>
+        <div class="chart-card"><div><h3>Specification snapshot</h3><p class="muted">Driving range comparison (km)</p></div><div id="rangeChart" class="bar-chart"></div></div>
+      </div>
+    </section>
+
+    <section class="insights section">
+      <div><p class="eyebrow">QUICK INSIGHTS</p><h2>Know what matters</h2><p class="muted">Use these highlights as a starting point. The best choice depends on your budget, daily travel and charging access.</p></div>
+      <div class="insight-grid" id="insightGrid"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div><p class="eyebrow">ABOUT THIS PROJECT</p><h2>Making EV choices simpler.</h2></div>
+      <p>This student project demonstrates how vehicle specifications can be organised and compared through an interactive website. It focuses on four factors: ex-showroom price, battery capacity, claimed driving range and charging time.</p>
+      <p class="disclaimer"><strong>Data note:</strong> The included figures are illustrative demo data for demonstrating the project, not a live price/specification feed. EV specifications vary by model year, variant, battery pack, charger type, temperature and test cycle. Verify every figure with the manufacturer's official website before using this project for a real purchase decision or academic submission.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-icon">⚡</span> EV<span>Compare</span></a><span>Student project · Electric Cars Comparison</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
